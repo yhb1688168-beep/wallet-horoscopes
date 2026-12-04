@@ -1,11 +1,11 @@
-// Wallet Horoscopes for Next Week — written by a tiny program for the make.fun contest.
-// The program writes the entry to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
+// Wallet Horoscopes for Next Week — next week's horoscope for a crypto wallet.
+// The program writes the line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR).
 import { writeFileSync } from "node:fs";
 import { mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 function entry(): string {
-  return "Mercury enters your portfolio: buy the top, sell the bottom, blame the moon. Your seed phrase stays your only friend.";
+  return "Mercury enters your portfolio: buy the top, sell the bottom, blame the moon. Your seed phrase remains your only true friend.";
 }
 
 function main(): void {
